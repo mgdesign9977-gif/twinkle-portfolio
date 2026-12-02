@@ -1,3 +1,3 @@
 # portfilo
 https://twinkle410.github.io/twinkle-portfolio/index.html
-https://share.gemini.google/KVCSt6zCJp4Q - gemini conver.
+https://chatgpt.com/share/6afd3b43-e9fc-83e8-8b68-2acdd86f0317
