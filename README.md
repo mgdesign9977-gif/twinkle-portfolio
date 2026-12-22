@@ -18,7 +18,7 @@ https://prosender.tech/how-to-use
 ------
 Hello! 😊
 
-Thank you for visiting our **Jan Shakti stall at the Khadiya Kharek Expo, Gandhinagar!**
+Thank you for visiting our **Jan Shakti stall at the Khadiya Khurak Expo, Gandhinagar!**
 
 I'm Twinkle from the Jan Shakti Sales Team.
 
